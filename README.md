@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi all, I'm CrystalGuan40
 
-<!--
-**CrystalGuan40/CrystalGuan40** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Platform engineer · Python & FastAPI
 
-Here are some ideas to get you started:
+Minimal code, maximal vibes. 🌙
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I'm into:** side projects and clean code
+
+**A few things about me:** Platform engineer · Python & FastAPI.
+
+**Off the clock:** I prefer tabs, but I will not fight you about it.
+
+**Toolbox:** Go & Docker, C & Linux, Scala, Python & FastAPI, Python & pandas, Zig, JavaScript & React
